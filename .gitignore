@@ -1,0 +1,7 @@
+__pycache__/
+*.db
+snapshots/
+rack_map.json.local
+.env
+*.pt
+.venv/
